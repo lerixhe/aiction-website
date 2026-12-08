@@ -122,34 +122,54 @@ const alternateUrls = {
 
 <style is:global>
   :root {
-    --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
-    --font-mono: 'JetBrains Mono', monospace;
+    --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     --max-width: 1200px;
-    --header-height: 64px;
+    --header-height: 68px;
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-full: 9999px;
   }
 
   [data-theme="light"] {
-    --color-bg: #ffffff;
-    --color-bg-rgb: 255, 255, 255;
-    --color-bg-secondary: #f5f5f5;
-    --color-text: #1a1a1a;
-    --color-text-rgb: 26, 26, 26;
-    --color-text-secondary: #666666;
+    --color-bg: #fafafa;
+    --color-bg-rgb: 250, 250, 250;
+    --color-bg-secondary: #ffffff;
+    --color-bg-tertiary: #f1f5f9;
+    --color-text: #0f172a;
+    --color-text-rgb: 15, 23, 42;
+    --color-text-secondary: #475569;
+    --color-text-muted: #94a3b8;
     --color-accent: #2563eb;
+    --color-accent-rgb: 37, 99, 235;
     --color-accent-hover: #1d4ed8;
-    --color-border: #e5e5e5;
+    --color-accent-light: rgba(37, 99, 235, 0.08);
+    --color-border: #e2e8f0;
+    --color-border-hover: #cbd5e1;
+    --card-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.05), 0 2px 6px -1px rgba(15, 23, 42, 0.03);
+    --card-shadow-hover: 0 20px 30px -4px rgba(15, 23, 42, 0.08), 0 8px 12px -2px rgba(15, 23, 42, 0.04);
+    --glow: radial-gradient(circle at 50% -20%, rgba(37, 99, 235, 0.12) 0%, rgba(37, 99, 235, 0.02) 60%, transparent 80%);
   }
 
   [data-theme="dark"] {
-    --color-bg: #0a0a0a;
-    --color-bg-rgb: 10, 10, 10;
-    --color-bg-secondary: #111111;
-    --color-text: #ededed;
-    --color-text-rgb: 237, 237, 237;
-    --color-text-secondary: #a1a1a1;
+    --color-bg: #090a0f;
+    --color-bg-rgb: 9, 10, 15;
+    --color-bg-secondary: #11131c;
+    --color-bg-tertiary: #191c28;
+    --color-text: #f8fafc;
+    --color-text-rgb: 248, 250, 252;
+    --color-text-secondary: #94a3b8;
+    --color-text-muted: #64748b;
     --color-accent: #3b82f6;
-    --color-accent-hover: #2563eb;
-    --color-border: #262626;
+    --color-accent-rgb: 59, 130, 246;
+    --color-accent-hover: #60a5fa;
+    --color-accent-light: rgba(59, 130, 246, 0.12);
+    --color-border: rgba(255, 255, 255, 0.08);
+    --color-border-hover: rgba(255, 255, 255, 0.16);
+    --card-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.5), 0 0 1px 1px rgba(255, 255, 255, 0.05);
+    --card-shadow-hover: 0 24px 48px -12px rgba(0, 0, 0, 0.7), 0 0 1px 1px rgba(59, 130, 246, 0.3);
+    --glow: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(59, 130, 246, 0.22) 0%, rgba(99, 102, 241, 0.12) 40%, transparent 80%);
   }
 
   *,
@@ -167,10 +187,14 @@ const alternateUrls = {
   body {
     font-family: var(--font-sans);
     background-color: var(--color-bg);
+    background-image: var(--glow);
+    background-repeat: no-repeat;
+    background-attachment: scroll;
     color: var(--color-text);
     line-height: 1.6;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    min-height: 100vh;
   }
 
   a {

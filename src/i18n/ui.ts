@@ -17,9 +17,10 @@ export const ui = {
     'nav.skip': 'Skip to main content',
 
     // Hero
+    'hero.version': 'Chrome Extension · v0.6.0',
     'hero.title': 'Select text → Trigger AI → Continue in chat',
     'hero.subtitle':
-      'A lightweight Chrome extension for getting AI help on selected web content: pick an action from the inline toolbar, get streamed answers, and keep asking in a floating panel.',
+      'A lightweight Chrome extension for instant AI assistance on any webpage: inline toolbar, streamed answers, multi-turn floating panel, and dual-engine architecture.',
     'hero.cta.install': 'Install from Chrome Web Store',
     'hero.cta.github': 'View on GitHub',
 
@@ -27,30 +28,36 @@ export const ui = {
     'features.title': 'Features',
     'features.inline.title': 'Inline AI Toolbar',
     'features.inline.desc':
-      'Select text on any page, an inline toolbar appears beside your selection with custom actions, instant copy, and text-to-speech.',
-    'features.chat.title': 'Floating Chat Panel',
+      'Select text anywhere — toolbar appears instantly with configurable prompt actions, one-click copy, and Edge/system text-to-speech.',
+    'features.chat.title': 'Floating Multi-turn Panel',
     'features.chat.desc':
-      'Answers stream into a compact floating card. Switch to chat to ask follow-up questions — draggable, pinnable, per-tab session.',
-    'features.actions.title': 'Custom Actions',
+      'Answers stream into a compact floating card. Switch to conversational mode to ask follow-up questions — draggable, pinnable, per-tab isolated memory.',
+    'features.actions.title': 'Custom Actions & Rich Templates',
     'features.actions.desc':
-      'Create your own prompt templates with {selection} placeholders. Built-in actions for concise explanation and bilingual translation.',
-    'features.providers.title': 'Dual Engine: Official or Custom API',
+      'Turn prompt templates into one-click buttons. Supports {selection}, {pageTitle}, {pageUrl}, {metaDescription}, and {surround} placeholders.',
+    'features.providers.title': 'Dual Engine: Zero-setup or BYO-API',
     'features.providers.desc':
-      'Zero-setup official service (no account needed), or connect your own API: OpenAI, Anthropic Claude, Google Gemini, DeepSeek, OpenRouter, and more.',
+      'Official zero-configuration service (no registration or key required), or bring your own API: OpenAI, Anthropic Claude, Gemini, DeepSeek, OpenRouter, and local models via models.dev presets.',
 
-    // More Features
-    'more.title': 'More Features',
-    'more.reasoning': 'Reasoning display — view model thinking process and effort levels',
-    'more.darkmode': 'Dark mode — auto / light / dark theme',
-    'more.pdf': 'PDF viewer — built-in PDF viewer with AI assistance',
-    'more.backup': 'Backup & restore — export/import settings as JSON',
+    // Highlights Section
+    'highlights.title': 'Engineered for Daily Productivity',
+    'highlights.reasoning.title': 'Visible Reasoning & Effort Control',
+    'highlights.reasoning.desc': 'Inspect step-by-step thinking processes for reasoning models with configurable low/medium/high effort levels.',
+    'highlights.speech.title': 'Smart Voice Reading',
+    'highlights.speech.desc': 'Integrated Edge neural TTS and system voices with auto-language detection and speed controls.',
+    'highlights.pdf.title': 'Built-in PDF Reader',
+    'highlights.pdf.desc': 'Full AI assistance on academic papers and PDF documents — select text, trigger prompts, and analyze research directly in browser.',
+    'highlights.privacy.title': 'Privacy & Synchronized Storage',
+    'highlights.privacy.desc': 'Your API keys and conversation context stay strictly local in browser storage. Export/import your full setup with JSON backup.',
+    'highlights.i18n.title': '7 Interface Languages',
+    'highlights.i18n.desc': 'Fully localized in English, 简体中文, 繁體中文, 日本語, 한국어, Русский, and Tiếng Việt with auto-detection.',
 
     // Quick Start
-    'quickstart.title': 'Quick Start',
-    'quickstart.step1': 'Install AIction from the Chrome Web Store',
-    'quickstart.step2': 'Use the official engine out of the box, or add your custom API key in Options',
-    'quickstart.step3': 'Select any text on a webpage to reveal the inline toolbar',
-    'quickstart.step4': 'Click an action to stream the answer, then continue asking in the floating chat',
+    'quickstart.title': 'Quick Start in 30 Seconds',
+    'quickstart.step1': 'Install AIction from the Chrome Web Store with one click',
+    'quickstart.step2': 'Zero config needed: the official engine is ready out of the box',
+    'quickstart.step3': 'Select any paragraph on any website to reveal the inline action bar',
+    'quickstart.step4': 'Stream concise answers or switch to your own OpenAI-compatible API key anytime',
 
     // Footer
     'footer.github': 'GitHub',
@@ -113,40 +120,47 @@ export const ui = {
     'nav.skip': '跳转到主要内容',
 
     // Hero
+    'hero.version': 'Chrome 扩展 · v0.6.0',
     'hero.title': '选中文本 → 触发 AI → 继续对话',
     'hero.subtitle':
-      '轻量级 Chrome 扩展，为网页选中内容提供 AI 辅助：划词即出工具栏，流式作答，并在浮动面板中继续追问。',
+      '轻量级网页划词 AI 辅助 Chrome 扩展：划选即出内联工具栏、答案流式作答、多轮浮动追问，支持零门槛官方免配与自带 API 双引擎。',
     'hero.cta.install': '从 Chrome 应用商店安装',
     'hero.cta.github': '在 GitHub 上查看',
 
     // Features
-    'features.title': '功能特性',
+    'features.title': '核心特性',
     'features.inline.title': '内联 AI 工具栏',
     'features.inline.desc':
-      '在任意网页选中文本，工具栏随选区浮现，支持自定义动作、一键复制与朗读，无需切标签页或复制粘贴。',
-    'features.chat.title': '浮动对话面板',
+      '在任意网页选中文本，工具栏随选区浮现，集成自定义动作、一键复制与基于 Edge/系统语音的智能朗读。',
+    'features.chat.title': '浮动多轮会话面板',
     'features.chat.desc':
-      '紧凑卡片流式作答，一键切入追问态。面板可拖拽、可钉住，每页独立会话，刷新或关闭标签即销毁。',
-    'features.actions.title': '动作自由定制',
+      '紧凑卡片流式作答，一键切入追问态。面板可拖拽、可钉住固定，单页面内存独立会话，标签页关闭或刷新即销毁。',
+    'features.actions.title': '动作自由定制与丰富占位符',
     'features.actions.desc':
-      '每个动作都是提示词模板，支持 {selection} 占位符。内置结论前置的「解释」与自动判断方向的「中英互译」。',
+      '提示词模板一键封装为按钮，支持 {selection}、{pageTitle}、{pageUrl}、{metaDescription} 与 {surround} 上下文占位符。',
     'features.providers.title': '双引擎：官方免配或自填 API',
     'features.providers.desc':
-      '零配置开箱即用的官方服务（免注册），或接入你自己的模型：OpenAI、Anthropic Claude、Gemini、DeepSeek、OpenRouter 等。',
+      '开箱即用官方服务（无需注册、免配 Key），或直连你的服务商：OpenAI、Anthropic Claude、Gemini、DeepSeek、OpenRouter 等，预设来自 models.dev。',
 
-    // More Features
-    'more.title': '更多功能',
-    'more.reasoning': '思维链展示 — 支持查看推理过程与思考力度调节',
-    'more.darkmode': '深色模式 — 自动 / 浅色 / 深色主题',
-    'more.pdf': 'PDF 阅读器 — 内置 PDF 查看器，阅读文献直接划词提问',
-    'more.backup': '备份恢复 — 以 JSON 格式一键导入/导出所有配置',
+    // Highlights Section
+    'highlights.title': '为高频效率打造的细节',
+    'highlights.reasoning.title': '思维链展示与思考力度',
+    'highlights.reasoning.desc': '原生支持推理模型思考过程流式展示，可精细调控 low / medium / high 思考力度。',
+    'highlights.speech.title': '多语言文本朗读',
+    'highlights.speech.desc': '支持 Edge 在线语音与系统原声，自动根据文本语言匹配发音人，支持语速自由调节。',
+    'highlights.pdf.title': '内置 PDF 专业阅读器',
+    'highlights.pdf.desc': '文献与电子书无需复制到外部网页，在内置阅读器中直接划词提问、快速提取关键信息与翻译。',
+    'highlights.privacy.title': '隐私优先与本地存储',
+    'highlights.privacy.desc': '你的私有 API Key 与会话上下文仅留在本机存储，支持整份配置一键 JSON 导出与恢复。',
+    'highlights.i18n.title': '7 种界面语言原生支持',
+    'highlights.i18n.desc': '简体中文、繁體中文、English、日本語、한국어、Русский 与 Tiếng Việt，默认自动跟随系统。',
 
     // Quick Start
-    'quickstart.title': '快速上手',
-    'quickstart.step1': '从 Chrome 网上应用店安装 AIction 扩展',
-    'quickstart.step2': '直接使用官方免配置服务，或在「选项」中填入自己的 API Key',
-    'quickstart.step3': '在任意网页划选一段文字，工具栏随即浮现',
-    'quickstart.step4': '点击动作查看流式作答，在浮动面板里继续深入追问',
+    'quickstart.title': '30 秒极速上手',
+    'quickstart.step1': '从 Chrome 网上应用店一键安装 AIction 扩展',
+    'quickstart.step2': '免去繁琐配置：官方引擎已开箱就绪，直接可用',
+    'quickstart.step3': '在任意网页划选文本，轻点浮现的动作按钮流式查看回答',
+    'quickstart.step4': '随时在「选项」或工具栏弹窗无缝切换为自己的 API Key 与模型',
 
     // Footer
     'footer.github': 'GitHub',

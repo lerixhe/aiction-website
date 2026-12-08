@@ -51,15 +51,17 @@ const t = useTranslations(lang);
 
 <style>
   .demo {
-    padding: 5rem 0;
-    background: var(--color-bg-secondary);
+    padding: 6rem 0;
+    position: relative;
   }
 
   .section-title {
-    font-size: 2rem;
+    font-size: clamp(1.75rem, 3vw, 2.25rem);
     font-weight: 700;
+    letter-spacing: -0.02em;
     text-align: center;
-    margin-bottom: 3rem;
+    margin-bottom: 3.5rem;
+    color: var(--color-text);
   }
 
   .demo-grid {
@@ -69,21 +71,23 @@ const t = useTranslations(lang);
   }
 
   .demo-item {
-    text-align: center;
+    text-align: left;
   }
 
   .demo-image {
     background: var(--color-bg);
     border: 1px solid var(--color-border);
-    border-radius: 12px;
+    border-radius: var(--radius-lg);
     overflow: hidden;
-    margin-bottom: 1rem;
-    transition: all 0.2s ease;
+    margin-bottom: 1.25rem;
+    box-shadow: var(--card-shadow);
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
   }
 
   .demo-image:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+    border-color: var(--color-border-hover);
+    transform: translateY(-6px);
+    box-shadow: var(--card-shadow-hover);
   }
 
   .demo-image img {
@@ -93,18 +97,18 @@ const t = useTranslations(lang);
   }
 
   .demo-label {
-    font-size: 1rem;
+    font-size: 1.05rem;
     font-weight: 600;
     color: var(--color-text);
+    padding: 0 0.25rem;
   }
 
   @media (max-width: 768px) {
     .demo {
-      padding: 3rem 0;
+      padding: 3.5rem 0;
     }
 
     .section-title {
-      font-size: 1.5rem;
       margin-bottom: 2rem;
     }
 
