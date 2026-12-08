@@ -118,13 +118,13 @@ lastUpdated: "2026年6月4日"
 ## 联系我们
 
 如果您对本隐私政策有任何疑问，请联系我们：
-- GitHub：https://github.com/lerixhe/aiction/issues
+- GitHub：https://github.com/lerixhe/aiction-browser/issues
 - 邮箱：support@aiction.app
 
 ## 开源
 
 本扩展是开源的。您可以在以下地址查看完整源代码：
-https://github.com/lerixhe/aiction
+https://github.com/lerixhe/aiction-browser
 
 ---
 

@@ -18,8 +18,8 @@ Static landing page for the AIction Chrome extension. Astro 6 + TypeScript stric
 - Adding a new page: create `src/pages/<path>.astro` and `src/pages/zh/<path>.astro`, add translation keys to `ui.ts`
 
 ## Related Project (Chrome Extension)
-- Repo: `github.com/lerixhe/aiction`
-- Expected local path: `../aiction/`
+- Repo: `github.com/lerixhe/aiction-browser`
+- Expected local path: `../aiction-browser/`
 - Feature copy source: `../aiction/README.md`, `../aiction/README.zh-CN.md`
 - Screenshots: `../aiction/docs/images/` → copy to `public/images/` before use
 - When updating feature descriptions, always cross-reference the main project README

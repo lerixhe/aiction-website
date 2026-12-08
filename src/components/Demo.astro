@@ -11,27 +11,39 @@ const t = useTranslations(lang);
     <div class="demo-grid">
       <div class="demo-item">
         <div class="demo-image">
-          <img src="/images/bar.png" alt={t('demo.alt.toolbar')} loading="lazy" />
+          <picture>
+            <source srcset="/images/01-select-toolbar.webp" type="image/webp" />
+            <img src="/images/01-select-toolbar.png" alt={t('demo.alt.toolbar')} width="1280" height="800" loading="lazy" />
+          </picture>
         </div>
         <h3 class="demo-label">{t('features.inline.title')}</h3>
       </div>
       <div class="demo-item">
         <div class="demo-image">
-          <img src="/images/chat.png" alt={t('demo.alt.chat')} loading="lazy" />
+          <picture>
+            <source srcset="/images/02-instant-answer.webp" type="image/webp" />
+            <img src="/images/02-instant-answer.png" alt={t('demo.alt.chat')} width="1280" height="800" loading="lazy" />
+          </picture>
         </div>
         <h3 class="demo-label">{t('features.chat.title')}</h3>
       </div>
       <div class="demo-item">
         <div class="demo-image">
-          <img src="/images/actions.jpg" alt={t('demo.alt.actions')} loading="lazy" />
+          <picture>
+            <source srcset="/images/03-follow-up-chat.webp" type="image/webp" />
+            <img src="/images/03-follow-up-chat.png" alt={t('demo.alt.followup')} width="1280" height="800" loading="lazy" />
+          </picture>
         </div>
-        <h3 class="demo-label">{t('features.actions.title')}</h3>
+        <h3 class="demo-label">{t('demo.alt.followup')}</h3>
       </div>
       <div class="demo-item">
         <div class="demo-image">
-          <img src="/images/providers.jpg" alt={t('demo.alt.providers')} loading="lazy" />
+          <picture>
+            <source srcset="/images/04-custom-actions.webp" type="image/webp" />
+            <img src="/images/04-custom-actions.png" alt={t('demo.alt.actions')} width="1280" height="800" loading="lazy" />
+          </picture>
         </div>
-        <h3 class="demo-label">{t('features.providers.title')}</h3>
+        <h3 class="demo-label">{t('features.actions.title')}</h3>
       </div>
     </div>
   </div>

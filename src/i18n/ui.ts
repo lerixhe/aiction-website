@@ -19,7 +19,7 @@ export const ui = {
     // Hero
     'hero.title': 'Select text → Trigger AI → Continue in chat',
     'hero.subtitle':
-      'A lightweight Chrome extension for getting AI help on selected web content. Supports any OpenAI-compatible endpoint.',
+      'A lightweight Chrome extension for getting AI help on selected web content: pick an action from the inline toolbar, get streamed answers, and keep asking in a floating panel.',
     'hero.cta.install': 'Install from Chrome Web Store',
     'hero.cta.github': 'View on GitHub',
 
@@ -27,30 +27,30 @@ export const ui = {
     'features.title': 'Features',
     'features.inline.title': 'Inline AI Toolbar',
     'features.inline.desc':
-      'Select text on any page, a toolbar appears with configurable actions. No need to switch tabs or copy-paste.',
+      'Select text on any page, an inline toolbar appears beside your selection with custom actions, instant copy, and text-to-speech.',
     'features.chat.title': 'Floating Chat Panel',
     'features.chat.desc':
-      'Continue the conversation in a draggable, resizable panel with streaming responses.',
+      'Answers stream into a compact floating card. Switch to chat to ask follow-up questions — draggable, pinnable, per-tab session.',
     'features.actions.title': 'Custom Actions',
     'features.actions.desc':
-      'Create your own prompt templates with {text} placeholders. Built-in actions for explanation and translation.',
-    'features.providers.title': 'Multi-Provider Support',
+      'Create your own prompt templates with {selection} placeholders. Built-in actions for concise explanation and bilingual translation.',
+    'features.providers.title': 'Dual Engine: Official or Custom API',
     'features.providers.desc':
-      'OpenAI, Anthropic Claude, Google Gemini, DeepSeek, OpenRouter, or any OpenAI-compatible API.',
+      'Zero-setup official service (no account needed), or connect your own API: OpenAI, Anthropic Claude, Google Gemini, DeepSeek, OpenRouter, and more.',
 
     // More Features
     'more.title': 'More Features',
-    'more.reasoning': 'Reasoning display — view model thinking process',
+    'more.reasoning': 'Reasoning display — view model thinking process and effort levels',
     'more.darkmode': 'Dark mode — auto / light / dark theme',
     'more.pdf': 'PDF viewer — built-in PDF viewer with AI assistance',
     'more.backup': 'Backup & restore — export/import settings as JSON',
 
     // Quick Start
     'quickstart.title': 'Quick Start',
-    'quickstart.step1': 'Right-click the extension icon → Options',
-    'quickstart.step2': 'Add a model service (API URL + Key + Model)',
-    'quickstart.step3': 'Click "Test Connection"',
-    'quickstart.step4': 'Select text on any page → click the toolbar → choose an action',
+    'quickstart.step1': 'Install AIction from the Chrome Web Store',
+    'quickstart.step2': 'Use the official engine out of the box, or add your custom API key in Options',
+    'quickstart.step3': 'Select any text on a webpage to reveal the inline toolbar',
+    'quickstart.step4': 'Click an action to stream the answer, then continue asking in the floating chat',
 
     // Footer
     'footer.github': 'GitHub',
@@ -73,10 +73,10 @@ export const ui = {
 
     // Demo
     'demo.title': 'Demo',
-    'demo.alt.toolbar': 'AIction Toolbar',
-    'demo.alt.chat': 'AIction Chat',
-    'demo.alt.actions': 'AIction Actions',
-    'demo.alt.providers': 'AIction Providers',
+    'demo.alt.toolbar': 'AIction Toolbar on Selection',
+    'demo.alt.chat': 'Streamed Answer Card',
+    'demo.alt.followup': 'Follow-up Chat in Floating Panel',
+    'demo.alt.actions': 'Custom Actions & Prompts',
 
     // Hero demo
     'hero.chrome': 'Chrome Browser',
@@ -115,7 +115,7 @@ export const ui = {
     // Hero
     'hero.title': '选中文本 → 触发 AI → 继续对话',
     'hero.subtitle':
-      '轻量级 Chrome 扩展，为网页选中内容提供 AI 辅助。支持任意 OpenAI 兼容端点。',
+      '轻量级 Chrome 扩展，为网页选中内容提供 AI 辅助：划词即出工具栏，流式作答，并在浮动面板中继续追问。',
     'hero.cta.install': '从 Chrome 应用商店安装',
     'hero.cta.github': '在 GitHub 上查看',
 
@@ -123,30 +123,30 @@ export const ui = {
     'features.title': '功能特性',
     'features.inline.title': '内联 AI 工具栏',
     'features.inline.desc':
-      '在任意网页选中文本，工具栏随即出现，提供可配置的 AI 动作。无需切换标签页或复制粘贴。',
-    'features.chat.title': '浮动聊天面板',
+      '在任意网页选中文本，工具栏随选区浮现，支持自定义动作、一键复制与朗读，无需切标签页或复制粘贴。',
+    'features.chat.title': '浮动对话面板',
     'features.chat.desc':
-      '在可拖拽、可调整大小的面板中继续对话，支持流式响应。',
-    'features.actions.title': '自定义动作',
+      '紧凑卡片流式作答，一键切入追问态。面板可拖拽、可钉住，每页独立会话，刷新或关闭标签即销毁。',
+    'features.actions.title': '动作自由定制',
     'features.actions.desc':
-      '创建自己的提示词模板，使用 {text} 占位符。内置解释和翻译动作。',
-    'features.providers.title': '多模型支持',
+      '每个动作都是提示词模板，支持 {selection} 占位符。内置结论前置的「解释」与自动判断方向的「中英互译」。',
+    'features.providers.title': '双引擎：官方免配或自填 API',
     'features.providers.desc':
-      'OpenAI、Anthropic Claude、Google Gemini、DeepSeek、OpenRouter，或任何 OpenAI 兼容 API。',
+      '零配置开箱即用的官方服务（免注册），或接入你自己的模型：OpenAI、Anthropic Claude、Gemini、DeepSeek、OpenRouter 等。',
 
     // More Features
     'more.title': '更多功能',
-    'more.reasoning': '思维链展示 — 查看模型推理过程',
+    'more.reasoning': '思维链展示 — 支持查看推理过程与思考力度调节',
     'more.darkmode': '深色模式 — 自动 / 浅色 / 深色主题',
-    'more.pdf': 'PDF 查看器 — 内置 PDF 查看器，支持 AI 辅助',
-    'more.backup': '备份恢复 — 以 JSON 格式导入/导出配置',
+    'more.pdf': 'PDF 阅读器 — 内置 PDF 查看器，阅读文献直接划词提问',
+    'more.backup': '备份恢复 — 以 JSON 格式一键导入/导出所有配置',
 
     // Quick Start
     'quickstart.title': '快速上手',
-    'quickstart.step1': '右键扩展图标 → 选项',
-    'quickstart.step2': '添加模型服务（API URL + Key + Model）',
-    'quickstart.step3': '点击"测试连接"',
-    'quickstart.step4': '在任意网页选中文本 → 点击工具栏 → 选择动作',
+    'quickstart.step1': '从 Chrome 网上应用店安装 AIction 扩展',
+    'quickstart.step2': '直接使用官方免配置服务，或在「选项」中填入自己的 API Key',
+    'quickstart.step3': '在任意网页划选一段文字，工具栏随即浮现',
+    'quickstart.step4': '点击动作查看流式作答，在浮动面板里继续深入追问',
 
     // Footer
     'footer.github': 'GitHub',
@@ -169,10 +169,10 @@ export const ui = {
 
     // Demo
     'demo.title': '演示',
-    'demo.alt.toolbar': 'AIction 工具栏',
-    'demo.alt.chat': 'AIction 聊天',
-    'demo.alt.actions': 'AIction 动作',
-    'demo.alt.providers': 'AIction 模型',
+    'demo.alt.toolbar': '划词浮现工具栏',
+    'demo.alt.chat': '卡片流式作答',
+    'demo.alt.followup': '浮动面板追问',
+    'demo.alt.actions': '设置页自定义动作',
 
     // Hero demo
     'hero.chrome': 'Chrome 浏览器',

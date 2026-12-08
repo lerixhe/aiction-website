@@ -118,13 +118,13 @@ We may update this Privacy Policy from time to time. We will notify you of any c
 ## Contact Us
 
 If you have questions about this Privacy Policy, please contact us:
-- GitHub: https://github.com/lerixhe/aiction/issues
+- GitHub: https://github.com/lerixhe/aiction-browser/issues
 - Email: support@aiction.app
 
 ## Open Source
 
 This extension is open source. You can review the complete source code at:
-https://github.com/lerixhe/aiction
+https://github.com/lerixhe/aiction-browser
 
 ---
 
