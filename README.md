@@ -64,7 +64,7 @@ public/                  # static assets: images, icons, favicon, manifest.json,
 - All UI copy lives in `src/i18n/ui.ts`. Components call `getLangFromUrl(Astro.url)` and `useTranslations(lang)`; avoid hard-coding text in components.
 - Adding a page: create `src/pages/<path>.astro` **and** `src/pages/zh/<path>.astro`, then add the new keys to both dictionaries.
 - Missing Chinese routes are rewritten to the English version (`fallbackType: 'rewrite'`), so a new page degrades gracefully before its translation lands.
-- The privacy policy body lives in `src/content/privacy/{en,zh}.md`. Keep the front-matter `title`/`description`/`lastUpdated` in sync with the visible "Last Updated" line.
+- The privacy policy body lives in `src/content/privacy/{en,zh}.md`. Keep the front-matter `title`/`description`/`lastUpdated` in sync with the visible "Last Updated" line, and mirror the extension's `../aiction-browser/docs/PRIVACY_POLICY.md` whenever its data-flow or permission disclosures change.
 
 ## Editing content
 

@@ -20,8 +20,11 @@ Static landing page for the AIction Chrome extension. Astro 6 + TypeScript stric
 ## Related Project (Chrome Extension)
 - Repo: `github.com/lerixhe/aiction-browser`
 - Expected local path: `../aiction-browser/`
-- Feature copy source: `../aiction/README.md`, `../aiction/README.zh-CN.md`
-- Screenshots: `../aiction/docs/images/` → copy to `public/images/` before use
+- Feature copy source: `../aiction-browser/README.md`, `../aiction-browser/README.zh-CN.md`
+- Privacy policy source of truth: `../aiction-browser/docs/PRIVACY_POLICY.md` — keep
+  `src/content/privacy/{en,zh}.md` and their `lastUpdated` front-matter in sync with it
+- Screenshots: `../aiction-browser/store/screenshots/` (1280×800) → copy `.png` + `.webp` pairs to
+  `public/images/` before use
 - When updating feature descriptions, always cross-reference the main project README
 
 ## Deployment

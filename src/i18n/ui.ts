@@ -34,7 +34,7 @@ export const ui = {
       'Answers stream into a compact floating card. Switch to conversational mode to ask follow-up questions — draggable, pinnable, per-tab isolated memory.',
     'features.actions.title': 'Custom Actions & Rich Templates',
     'features.actions.desc':
-      'Turn prompt templates into one-click buttons. Supports {selection}, {pageTitle}, {pageUrl}, {metaDescription}, and {surround} placeholders.',
+      'Turn prompt templates into one-click buttons. Supports {selection}, {pageTitle}, {pageUrl}, {metaDescription}, {surround}, and {uiLanguage} placeholders.',
     'features.providers.title': 'Dual Engine: Zero-setup or BYO-API',
     'features.providers.desc':
       'Official zero-configuration service (no registration or key required), or bring your own API: OpenAI, Anthropic Claude, Gemini, DeepSeek, OpenRouter, and local models via models.dev presets.',
@@ -48,9 +48,9 @@ export const ui = {
     'highlights.pdf.title': 'Built-in PDF Reader',
     'highlights.pdf.desc': 'Full AI assistance on academic papers and PDF documents — select text, trigger prompts, and analyze research directly in browser.',
     'highlights.privacy.title': 'Privacy & Synchronized Storage',
-    'highlights.privacy.desc': 'Your API keys and conversation context stay strictly local in browser storage. Export/import your full setup with JSON backup.',
+    'highlights.privacy.desc': "Your API keys live in the extension's own Chrome storage (synced only when you enable Chrome Sync); conversation context stays in memory. Export/import your full setup with JSON backup.",
     'highlights.i18n.title': '7 Interface Languages',
-    'highlights.i18n.desc': 'Fully localized in English, 简体中文, 繁體中文, 日本語, 한국어, Русский, and Tiếng Việt with auto-detection.',
+    'highlights.i18n.desc': 'Fully localized in English, 简体中文, 繁體中文, 日本語, 한국어, Русский, and Tiếng Việt — it follows your browser language by default.',
 
     // Quick Start
     'quickstart.title': 'Quick Start in 30 Seconds',
@@ -137,7 +137,7 @@ export const ui = {
       '紧凑卡片流式作答，一键切入追问态。面板可拖拽、可钉住固定，单页面内存独立会话，标签页关闭或刷新即销毁。',
     'features.actions.title': '动作自由定制与丰富占位符',
     'features.actions.desc':
-      '提示词模板一键封装为按钮，支持 {selection}、{pageTitle}、{pageUrl}、{metaDescription} 与 {surround} 上下文占位符。',
+      '提示词模板一键封装为按钮，支持 {selection}、{pageTitle}、{pageUrl}、{metaDescription}、{surround} 与 {uiLanguage} 等占位符。',
     'features.providers.title': '双引擎：官方免配或自填 API',
     'features.providers.desc':
       '开箱即用官方服务（无需注册、免配 Key），或直连你的服务商：OpenAI、Anthropic Claude、Gemini、DeepSeek、OpenRouter 等，预设来自 models.dev。',
@@ -150,10 +150,10 @@ export const ui = {
     'highlights.speech.desc': '支持 Edge 在线语音与系统原声，自动根据文本语言匹配发音人，支持语速自由调节。',
     'highlights.pdf.title': '内置 PDF 专业阅读器',
     'highlights.pdf.desc': '文献与电子书无需复制到外部网页，在内置阅读器中直接划词提问、快速提取关键信息与翻译。',
-    'highlights.privacy.title': '隐私优先与本地存储',
-    'highlights.privacy.desc': '你的私有 API Key 与会话上下文仅留在本机存储，支持整份配置一键 JSON 导出与恢复。',
+    'highlights.privacy.title': '隐私优先与数据存储',
+    'highlights.privacy.desc': '你的 API Key 存放在扩展自己的 Chrome 存储中（仅在你开启 Chrome 同步时跨设备同步），会话上下文只留在内存；支持整份配置一键 JSON 导出与恢复。',
     'highlights.i18n.title': '7 种界面语言原生支持',
-    'highlights.i18n.desc': '简体中文、繁體中文、English、日本語、한국어、Русский 与 Tiếng Việt，默认自动跟随系统。',
+    'highlights.i18n.desc': '简体中文、繁體中文、English、日本語、한국어、Русский 与 Tiếng Việt，默认跟随浏览器语言。',
 
     // Quick Start
     'quickstart.title': '30 秒极速上手',
