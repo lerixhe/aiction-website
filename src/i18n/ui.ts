@@ -16,6 +16,12 @@ export const ui = {
     'nav.download': 'Download',
     'nav.skip': 'Skip to main content',
 
+    // Account (P1 progressive enhancement)
+    'account.sign_in': 'Sign in',
+    'account.menu': 'Account menu',
+    'account.overview': 'Account center',
+    'account.sign_out': 'Sign out',
+
     // Hero
     'hero.version': 'Chrome Extension · v0.6.0',
     'hero.title': 'Select text → Trigger AI → Continue in chat',
@@ -118,6 +124,12 @@ export const ui = {
     'nav.changelog': '更新日志',
     'nav.download': '下载',
     'nav.skip': '跳转到主要内容',
+
+    // Account (P1 progressive enhancement)
+    'account.sign_in': '登录',
+    'account.menu': '账号菜单',
+    'account.overview': '账号中心',
+    'account.sign_out': '退出登录',
 
     // Hero
     'hero.version': 'Chrome 扩展 · v0.6.0',
